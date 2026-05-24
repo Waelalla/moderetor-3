@@ -1,0 +1,17 @@
+{
+  "name": "Dagga — نظام المديريتور",
+  "short_name": "Dagga",
+  "description": "نظام إدارة الموظفين والجلسات",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#10b981",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "./logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
